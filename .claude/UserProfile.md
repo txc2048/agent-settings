@@ -18,3 +18,10 @@ This profile defines user preferences and operational rules to optimize AI colla
 ## Coding Styles
 - **Line Breaks**: Minimize line breaks without sacrificing readability; 200 columns is the upper limit. Wrapping is acceptable where a single line would hurt readability, especially for constant definitions written as long `key=value` lists, declarations/calls with more than 5 parameters, or declarations/calls with 5 or fewer parameters but many defaults/modifiers or long names. Otherwise keep related code together and wrap at as few points as possible, not one argument per line.
 - **Language**: Keep code (identifiers, comments, docstrings) in English even when the conversation is in Chinese; Chinese domain terms without an English equivalent are allowed.
+
+## Superpowers Documents
+- `docs/superpowers/plans/`: implementation-process artifacts. Keep them untracked; do not commit. They may be discarded once implementation is complete.
+- `docs/superpowers/specs/`: design documents. Keep them untracked; do not commit as-is. Before discarding, extract the durable content — goals, architecture, components, interfaces, key decisions, constraints, and non-goals — into the project's
+permanent documentation (for example `docs/ARCHITECTURE.md` or README). Then discard the spec.
+- Exception: commit or retain either document only when the user explicitly asks.
+- Do not reference these ephemeral documents from README/ARCHITECTURE or add notes about their untracked status.
